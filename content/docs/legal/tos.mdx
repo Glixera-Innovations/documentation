@@ -3,34 +3,57 @@ title: Terms of Service (TOS)
 description: Terms on how you use our services.
 ---
 
+import { Accordion, Accordions } from "fumadocs-ui/components/accordion";
+
 <Callout>
-    This page was written and decided by Glixera Leadership Team. If you notice any issues within this page, please open a support ticket.
+  This page was written and decided by Glixera Leadership Team. If you notice
+  any issues within this page, please open a support ticket.
 </Callout>
 
-### Redistribution
-You are not allowed to resell, redistribute or re-upload our assets, since it is still our property and not yours.
-
-### Modification to scripts
-You should not try to deobfuscate our scripts purposely for malicious or unauthorised modifications of scripts.
-
-### Custom Models
-You are allowed to customize models as long as you do not remove the branding, unless permitted by Management Team. Group Affiliates are exceptions of this rule.
-
-### Our Assets
-You are not allowed to use our assets on the models that aren't manufactured by Glixera Innovations, NemusTechs or Wodnisty.
-
-### Our Reputation
-We may issue licenses removal & blacklists if your usage of the products may affect our reputation.
-
-### Using Products Without Proper License
-If you try to use our products without having a proper license, it'll be logged to our Vault - sometimes we may issue a blacklist depending on the severity of incident.
-
-### Action Rights
-We have rights to manage your licenses - whenever breach of policies happens, your access to the license may be revoked.
-We may report your experiences if your usage of Glixera's products breaches the Roblox' ToS.
-
-### Refunds Request
-Before you request for refund, please ensure that you review Refund Policy.
-
-### TOS Changes
-The TOS (Terms of Service) can and will be updated at any time as neccessary. You'll be informed once the terms of services has changed.
+<Accordions multiple>
+  <Accordion title="Understanding a license" id="understanding-a-license">
+    Licenses stand for our approval for you to use our products. <br />
+    They are not permanent and we have the rights to modify and/or revoke your
+    license if you breach our ToS.
+  </Accordion>
+  <Accordion title="Redistribution" id="redistribution">
+    You are not allowed to resell, redistribute or re-upload our assets.
+  </Accordion>
+  <Accordion
+    title="Modification of our scripts"
+    id="modification-of-our-scripts"
+  >
+    You should not try to deobfuscate or modify our scripts for any malicious or
+    unauthorised changes.
+  </Accordion>
+  <Accordion title="Customization" id="customization">
+    You are allowed to customize models as long as you do not remove the
+    branding, unless permitted by Management Team. <br />
+    Group Affiliates are given an exception.
+  </Accordion>
+  <Accordion title="Our Assets" id="our-assets">
+    You are not allowed to use our assets on models that aren't manufactured by
+    Glixera Innovations, NemusTechs or Wodnisty.
+  </Accordion>
+  <Accordion title="Our Reputation" id="our-reputation">
+    We may issue license removal & blacklists if your usage of our products may
+    affect our reputation negatively.
+  </Accordion>
+  <Accordion
+    title="Using Products Without a Proper License"
+    id="using-products-without-a-proper-license"
+  >
+    Using our products without proper licenses will be logged. Depending on the
+    severity, action may be taken.
+  </Accordion>
+  <Accordion title="Refunds" id="refunds">
+    It is your responsibility to read and understand our refund policy. If you
+    request a refund, it is assumed you agreed to the refund policy. <br />
+    You can find the refund policy [here](/legal/refunds).
+  </Accordion>
+  <Accordion title="Changes to our ToS" id="changes-to-our-tos">
+    The TOS (Terms of Service) can and will be updated at any time. <br />
+    You will be informed on our [Discord server](https://discord.glixera.eu) if
+    that happens.
+  </Accordion>
+</Accordions>
